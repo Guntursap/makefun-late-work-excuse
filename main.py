@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """The funniest one-line excuse for being late to work.
 
+Rationale: a three-beat escalation in one breath — alarm goes off
+(setup), gets negotiated down to a "strongly worded suggestion"
+(twist: corporate-speak for hitting snooze), then the sleeper misses
+the appeal (tag that tops the twist, punchline on the last word).
+Self-deprecating, blames nobody else, speaks aloud cleanly.
+
 Deterministic, standard library only. Prints exactly one line.
 If MAKEFUN_OUTPUT_DIR is set, also writes the line to output.txt there.
 """
